@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">QuickScanPDF</string>
+    <string name="scan_button">Escanear</string>
+    <string name="search_placeholder">Buscar documentos PDF…</string>
+    <string name="clear_search">Limpiar búsqueda</string>
+    <string name="empty_library_title">Aún no hay documentos</string>
+    <string name="empty_library_subtitle">Pulsa el botón «Escanear» para digitalizar tus documentos en PDF con recorte automático.</string>
+    <string name="empty_search_title">Sin resultados</string>
+    <string name="empty_search_subtitle">No se encontró ningún documento que coincida con «%1$s».</string>
+    <string name="menu_more_options">Más opciones</string>
+    <string name="action_open">Abrir</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_rename">Renombrar</string>
+    <string name="action_save_downloads">Guardar en Descargas</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="dialog_save_title">Guardar documento</string>
+    <string name="dialog_save_label">Nombre del archivo</string>
+    <string name="dialog_save_confirm">Guardar</string>
+    <string name="dialog_rename_title">Renombrar documento</string>
+    <string name="dialog_rename_confirm">Renombrar</string>
+    <string name="dialog_delete_title">Eliminar documento</string>
+    <string name="dialog_delete_message">¿Seguro que deseas eliminar «%1$s»? Esta acción no se puede deshacer.</string>
+    <string name="dialog_delete_confirm">Eliminar</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="error_empty_name">Introduce un nombre válido para el documento.</string>
+    <string name="error_no_pdf_viewer">No hay ninguna aplicación instalada para abrir archivos PDF.</string>
+    <string name="error_share_failed">No se pudo compartir el documento.</string>
+    <string name="error_scanner_start">No se pudo iniciar el escáner de documentos.</string>
+    <string name="share_chooser_title">Compartir PDF</string>
+    <string name="pdf_icon_description">Documento PDF</string>
+    <string name="page_count_singular">%1$d pág.</string>
+    <string name="page_count_plural">%1$d págs.</string>
+</resources>

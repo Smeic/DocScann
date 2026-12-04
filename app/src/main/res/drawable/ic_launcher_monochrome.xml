@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Esquinas del visor de escáner -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31,39 V34 C31,32.3 32.3,31 34,31 H39"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M69,31 H74 C75.7,31 77,32.3 77,34 V39"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31,69 V74 C31,75.7 32.3,77 34,77 H39"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M69,77 H74 C75.7,77 77,75.7 77,74 V69"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Contorno de documento con esquina doblada -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40.5,35 H60.5 L68.5,43 V71.5 C68.5,73.2 67.2,74.5 65.5,74.5 H40.5 C38.8,74.5 37.5,73.2 37.5,71.5 V38 C37.5,36.3 38.8,35 40.5,35 Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60.5,35 V41.5 C60.5,42.3 61.2,43 62,43 H68.5"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round" />
+
+    <!-- Línea de escaneo horizontal -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,55.5 H74"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Líneas del documento -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43.5,46 H56 M43.5,64.5 H62.5"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+</vector>

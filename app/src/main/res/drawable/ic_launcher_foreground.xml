@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Esquinas del visor de escáner con margen limpio alrededor del documento -->
+    <!-- Superior izquierda -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,38 V33 C30,31.3 31.3,30 33,30 H38"
+        android:strokeWidth="2.8"
+        android:strokeColor="#BFDBFE"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Superior derecha -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,30 H75 C76.7,30 78,31.3 78,33 V38"
+        android:strokeWidth="2.8"
+        android:strokeColor="#BFDBFE"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Inferior izquierda -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,70 V75 C30,76.7 31.3,78 33,78 H38"
+        android:strokeWidth="2.8"
+        android:strokeColor="#BFDBFE"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Inferior derecha -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,78 H75 C76.7,78 78,76.7 78,75 V70"
+        android:strokeWidth="2.8"
+        android:strokeColor="#BFDBFE"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Sombra suave proyectada por el documento -->
+    <path
+        android:fillColor="#330B1E4A"
+        android:pathData="M42.5,37 H61.8 L70.2,45.4 V72 C70.2,73.7 68.8,75 67.2,75 H42.5 C40.8,75 39.5,73.7 39.5,72 V40 C39.5,38.3 40.8,37 42.5,37 Z" />
+
+    <!-- Hoja de documento blanca con esquina superior derecha doblada -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,35 H61 L69,43 V70 C69,71.7 67.7,73 66,73 H42 C40.3,73 39,71.7 39,70 V38 C39,36.3 40.3,35 42,35 Z" />
+
+    <!-- Pliegue superior derecho -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M61,35 V41 C61,42.1 61.9,43 63,43 H69 Z" />
+
+    <!-- Líneas simuladas de contenido en el documento -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M44,44.2 H56 C56.6,44.2 57.1,44.7 57.1,45.3 C57.1,45.9 56.6,46.4 56,46.4 H44 C43.4,46.4 42.9,45.9 42.9,45.3 C42.9,44.7 43.4,44.2 44,44.2 Z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M44,49 H64 C64.6,49 65.1,49.5 65.1,50.1 C65.1,50.7 64.6,51.2 64,51.2 H44 C43.4,51.2 42.9,50.7 42.9,50.1 C42.9,49.5 43.4,49 44,49 Z" />
+
+    <!-- Haz de escaneo luminoso horizontal -->
+    <path android:pathData="M34.5,52.6 H73.5 V57.4 H34.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="52.6"
+                android:endX="54"
+                android:endY="57.4"
+                android:type="linear">
+                <item
+                    android:color="#0038BDF8"
+                    android:offset="0.0" />
+                <item
+                    android:color="#6638BDF8"
+                    android:offset="0.55" />
+                <item
+                    android:color="#0038BDF8"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#0EA5E9"
+        android:pathData="M35,54.2 H73 C73.6,54.2 74.1,54.7 74.1,55.2 C74.1,55.7 73.6,56.2 73,56.2 H35 C34.4,56.2 33.9,55.7 33.9,55.2 C33.9,54.7 34.4,54.2 35,54.2 Z" />
+
+    <!-- Etiqueta roja PDF centrada en la parte inferior -->
+    <path
+        android:fillColor="#DC2626"
+        android:pathData="M44.6,59.4 H63.4 C64.8,59.4 66,60.6 66,62 V67.2 C66,68.6 64.8,69.8 63.4,69.8 H44.6 C43.2,69.8 42,68.6 42,67.2 V62 C42,60.6 43.2,59.4 44.6,59.4 Z" />
+
+    <!-- Letras vectoriales "PDF" nítidas y centradas -->
+    <!-- P -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45.8,67.3 V61.9 H48.1 C49.1,61.9 49.7,62.5 49.7,63.4 C49.7,64.3 49.1,64.9 48.1,64.9 H45.8"
+        android:strokeWidth="1.45"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- D -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M52.2,67.3 V61.9 H54.1 C55.6,61.9 56.5,63 56.5,64.6 C56.5,66.2 55.6,67.3 54.1,67.3 Z"
+        android:strokeWidth="1.45"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- F -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M59.1,67.3 V61.9 H62.6 M59.1,64.6 H61.8"
+        android:strokeWidth="1.45"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
